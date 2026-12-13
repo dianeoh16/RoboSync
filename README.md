@@ -6,7 +6,7 @@
 부산 에코델타시티 5개 구역(스마트빌리지, 스마트시티랩, 헬스케어 빅데이터센터, EDC 전망대·수변공간, 동측 개발구역)에 적용한 프로토타입입니다.
 
 - **바로 써 보기**: https://dianeoh16.github.io/RoboSync/
-- **소개 영상 (37초)**: [robosync_intro.mp4](robosync_intro.mp4)
+- **소개 영상 (40초)**: [robosync_intro.mp4](robosync_intro.mp4)
 
 ![첫 화면](screenshots/00_intro.jpg)
 
