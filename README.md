@@ -1,4 +1,5 @@
-# RoboSync
+<p align="center"><img src="assets/robosync_logo.png" alt="RoboSync" width="520"></p>
+
 
 **디지털 트윈 기반 이기종 자율주행 로봇의 공간별 운영 수용성 평가 및 광역 안전관제 플랫폼**
 
